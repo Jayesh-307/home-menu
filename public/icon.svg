@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="96" fill="#FAF6EE"/>
+  <rect x="24" y="24" width="464" height="464" rx="80" fill="none" stroke="#B8860B" stroke-width="10"/>
+  <text x="256" y="235" text-anchor="middle" font-family="Georgia, serif" font-style="italic" font-weight="700" font-size="112" fill="#1A1815">Home</text>
+  <text x="256" y="345" text-anchor="middle" font-family="Georgia, serif" font-style="italic" font-weight="600" font-size="92" fill="#B8860B">Menu</text>
+</svg>

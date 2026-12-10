@@ -1,0 +1,17 @@
+{
+  "name": "Home Menu",
+  "short_name": "Home Menu",
+  "description": "Choose what your cook should make and send the order on WhatsApp.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#FAF6EE",
+  "theme_color": "#FAF6EE",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
